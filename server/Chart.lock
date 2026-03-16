@@ -1,0 +1,6 @@
+dependencies:
+- name: gateway
+  repository: https://helm.aquasec.com
+  version: 2022.4.17
+digest: sha256:2fb4ea5082f7e8332446b2770dde338eeb3def6f50ba8c47a6ed29779235bf67
+generated: "2025-08-25T12:12:59.029823095Z"
